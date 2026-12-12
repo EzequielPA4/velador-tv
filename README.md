@@ -40,12 +40,21 @@ Vos podés hacer lo mismo con tu TV: [instalalo con Claude](#instalalo-con-claud
 |:---:|:---:|
 | ![Moviendo una app con las flechas](docs/mover-apps.jpg) | ![Menú de apps de streaming](docs/streaming.jpg) |
 
-**Salvapantallas Galería**: rota colecciones y muestra el crédito de cada imagen.
+**Salvapantallas Galería**: pasa una imagen de cada colección por vez (arte, Argentina, espacio...) y muestra título, autor y licencia, con la hora y el clima.
+
+![Salvapantallas mostrando una foto de Cachi con su crédito](docs/galeria-argentina.jpg)
+
+**Colecciones de ejemplo** (6 imágenes de cada una, de la galería del autor):
 
 | Arte | Argentina | Espacio |
 |:---:|:---:|:---:|
-| ![Pintura de Hua Yan](docs/galeria-arte.jpg) | ![Iglesia de Cachi](docs/galeria-argentina.jpg) | ![La Tierra y la Luna desde la sonda Galileo](docs/galeria-espacio.jpg) |
-| Hua Yan, 1745 · Cleveland Museum of Art, CC0 | Foto: Bernard Gagnon, 2018 · [Wikimedia Commons](https://commons.wikimedia.org/?curid=82312723), CC BY-SA 4.0 | NASA, 1992 · dominio público |
+| ![Arte](docs/colecciones/arte.jpg) | ![Argentina](docs/colecciones/argentina.jpg) | ![Espacio](docs/colecciones/espacio.jpg) |
+| **Naturaleza** | **Aviación** | **Ciudades de noche** |
+| ![Naturaleza](docs/colecciones/naturaleza.jpg) | ![Aviación](docs/colecciones/aviacion.jpg) | ![Ciudades de noche](docs/colecciones/ciudades.jpg) |
+| **Mundo submarino** | **Arquitectura** | **Ciencia** |
+| ![Mundo submarino](docs/colecciones/submarino.jpg) | ![Arquitectura](docs/colecciones/arquitectura.jpg) | ![Ciencia](docs/colecciones/ciencia.jpg) |
+
+Autores y licencias de cada imagen: [docs/CREDITOS.md](docs/CREDITOS.md). Pinturas del Cleveland Museum of Art (CC0), fotos de la NASA (dominio público) y de Wikimedia Commons (CC BY / CC BY-SA).
 
 > El repositorio **no incluye imágenes**: cada uno arma su galería con sus temas favoritos (ver [Tu galería](#tu-galería)).
 
@@ -282,5 +291,5 @@ Java 17, `minSdk 26`, `compileSdk 34`, `targetSdk 29`. Sin dependencias de red n
 - Ambient TV agrega el clima completo, el Sol y la Luna, el salvapantallas Galería, la herramienta de galería, el reordenamiento desde el control, el menú Streaming, el diseño nuevo y la configuración para el Xiaomi Mi TV Stick.
 - Código bajo licencia **MIT** (ver [LICENSE](LICENSE)). Tipografías **Inter** y **Outfit** bajo SIL Open Font License 1.1 ([Inter](launcher/INTER-FONT-LICENSE-OFL.txt), [Outfit](launcher/FONT-LICENSE-OFL.txt)).
 - Datos del clima: [Open-Meteo](https://open-meteo.com) (CC BY 4.0).
-- Las imágenes de las capturas pertenecen a sus autores, con la licencia indicada debajo de cada una.
+- Las imágenes de las capturas y de las colecciones de ejemplo pertenecen a sus autores; ver [docs/CREDITOS.md](docs/CREDITOS.md).
 - No está afiliado a Anthropic, Google, Xiaomi ni a ninguna de las apps mencionadas; sus nombres y logos son de sus dueños.
