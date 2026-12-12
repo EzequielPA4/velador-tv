@@ -42,8 +42,6 @@ Vos podés hacer lo mismo con tu TV: [instalalo con Claude](#instalalo-con-claud
 
 **Salvapantallas Galería**: pasa una imagen de cada colección por vez (arte, Argentina, espacio...) y muestra título, autor y licencia, con la hora y el clima.
 
-![Salvapantallas mostrando una foto de Cachi con su crédito](docs/galeria-argentina.jpg)
-
 **Colecciones de ejemplo** (6 imágenes de cada una, de la galería del autor):
 
 | Arte | Argentina | Espacio |
