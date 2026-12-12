@@ -1,0 +1,23 @@
+# Herramientas locales
+tools/venv/
+tools/adbkey/
+__pycache__/
+*.pyc
+
+# Compilación
+launcher/.gradle/
+launcher/build/
+launcher/app/build/
+launcher/local.properties
+*.apk
+*.keystore
+*.jks
+
+# Datos de tu TV (serial, android_id, nombres de red) y tu galería: quedan en tu PC
+backup/
+galeria/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.idea/

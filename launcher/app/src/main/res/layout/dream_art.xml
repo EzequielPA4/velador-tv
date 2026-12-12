@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Salvapantallas Galería (ArtDream): dos imágenes que se funden, ficha de la obra, hora y clima. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF000000">
+
+    <ImageView
+        android:id="@+id/artA"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:alpha="0"
+        android:importantForAccessibility="no" />
+
+    <ImageView
+        android:id="@+id/artB"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:alpha="0"
+        android:importantForAccessibility="no" />
+
+    <!-- Sombra inferior suave para que el texto se lea sobre cualquier obra. -->
+    <View
+        android:id="@+id/artScrim"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/dream_scrim" />
+
+    <LinearLayout
+        android:id="@+id/artCaption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="48dp"
+        android:layout_marginBottom="36dp"
+        android:alpha="0"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/artTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="560dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:textColor="#F2FFFFFF"
+            android:textSize="20sp"
+            android:fontFamily="@font/inter"
+            android:fontVariationSettings="'wght' 500"
+            android:shadowColor="#99000000"
+            android:shadowRadius="8" />
+
+        <TextView
+            android:id="@+id/artMeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:maxWidth="560dp"
+            android:textColor="#B3FFFFFF"
+            android:textSize="13sp"
+            android:lineSpacingExtra="2dp"
+            android:fontFamily="@font/inter"
+            android:fontVariationSettings="'wght' 400"
+            android:shadowColor="#99000000"
+            android:shadowRadius="8" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/artClockBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="48dp"
+        android:layout_marginBottom="36dp"
+        android:gravity="end"
+        android:orientation="vertical">
+
+        <TextClock
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:format12Hour="h:mm"
+            android:format24Hour="HH:mm"
+            android:textColor="#F2FFFFFF"
+            android:textSize="44sp"
+            android:fontFamily="@font/inter"
+            android:fontVariationSettings="'wght' 300"
+            android:letterSpacing="-0.02"
+            android:includeFontPadding="false"
+            android:shadowColor="#99000000"
+            android:shadowRadius="10" />
+
+        <TextView
+            android:id="@+id/artWeather"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="#CCFFFFFF"
+            android:textSize="15sp"
+            android:fontFamily="@font/inter"
+            android:fontVariationSettings="'wght' 400"
+            android:shadowColor="#99000000"
+            android:shadowRadius="8" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,51 @@
+# Xiaomi Mi TV Stick (MiTV-AESP0, codename aquaman), Android TV 9 (SDK 28), 1 GB de RAM, Amlogic/droidlogic.
+# Sin sintonizador ni entradas HDMI propias: dejá live_tv_package vacío en config.xml.
+# Launcher de fábrica: com.google.android.tvlauncher (build-and-install lo desactiva al instalar Ambient TV).
+#
+# Aplicar:   TV_HOST=<ip del tv> tools/disable.sh examples/xiaomi-mi-tv-stick/debloat.txt
+# Deshacer:  TV_HOST=<ip del tv> tools/restore.sh examples/xiaomi-mi-tv-stick/debloat.txt
+# Todo se DESACTIVA (pm disable-user), nada se desinstala. Comentá (#) lo que quieras conservar.
+# Probado tanda por tanda, con reinicio y verificación después de cada una: todo persiste tras reiniciar.
+#
+# Notas de este firmware:
+# - NO desactivar: Play Store, servicios de Google (GMS/GSF), Ajustes, SystemUI, Bluetooth/control remoto,
+#   com.droidlogic.*, com.mitv.service, com.xiaomi.tvservice, WebView, el teclado, ni
+#   com.google.android.tungsten.setupwraith (guarda la red Wi-Fi configurada).
+# - Alphonso (tv.alphonso.alphonso_eula, rastreo de lo que mirás por reconocimiento de contenido) NO se
+#   puede desactivar: el firmware lo reactiva en cada arranque. Lo que sí funciona: abrir su pantalla de
+#   consentimiento y elegir "NO":  adb shell am start -n tv.alphonso.alphonso_eula/.MainActivity
+#   Tras reiniciar ya no arranca. Como refuerzo, usar un DNS privado que bloquee publicidad (ver README).
+# - Netflix y Prime Video vienen como apps de sistema y arrancan solas al prender el TV aunque no las uses
+#   (≈ 100 MB de RAM entre las dos). Forzar detención no persiste. Si casi no las usás, desactivarlas
+#   ayuda mucho en 1 GB de RAM; el botón Streaming de Ambient TV las vuelve a activar cuando quieras.
+# - Resultado en este equipo: ZRAM de 216 MB a ~50 MB y ~350 MB de RAM libre con el TV en reposo.
+
+# Telemetría de Xiaomi y Google
+com.miui.tv.analytics
+com.google.android.feedback
+com.google.android.tv.bugreportsender
+
+# PatchWall, recomendaciones y canales promocionados
+com.mitv.tvhome.atv
+com.mitv.tvhome.michannel
+com.xm.webcontent
+com.google.android.tvrecommendations
+android.autoinstalls.config.xioami.mibox3    # instalación automática de apps de socios (sic, "xioami")
+android.autoinstalls.config.xiaomi.mibox3
+
+# Servicios de Xiaomi en segundo plano
+com.mitv.milinkservice                         # MiLink (proyección de Xiaomi; Chromecast sigue andando)
+com.mitv.videoplayer
+com.xiaomi.mitv.updateservice                  # actualizaciones de firmware de Xiaomi
+
+# Google: lo que no se usa
+com.google.android.videos                      # Google Play Películas
+com.google.android.play.games
+com.google.android.katniss                     # búsqueda por voz / Asistente (desactiva el micrófono del control)
+com.google.android.speech.pumpkin
+com.google.android.marvin.talkback             # lector de pantalla (accesibilidad)
+com.google.android.backdrop                    # Modo ambiente de Google (~68 MB); lo reemplaza la Galería de Ambient TV
+
+# Opcional, según uso
+# com.netflix.ninja
+# com.amazon.amazonvideo.livingroom

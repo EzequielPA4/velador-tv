@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menú desplegable de vidrio (Streaming). -->
+<io.github.ezequielpa4.ambienttv.FrostLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/panel"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:tag="solid"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/menuTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="12dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="6dp"
+        android:textColor="#A6FFFFFF"
+        android:textSize="11sp"
+        android:fontFamily="@font/inter"
+        android:fontVariationSettings="'wght' 500"
+        android:letterSpacing="0.16"
+        android:textAllCaps="true" />
+
+    <LinearLayout
+        android:id="@+id/rows"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+
+    <TextView
+        android:id="@+id/menuHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="4dp"
+        android:textColor="#80FFFFFF"
+        android:textSize="11sp"
+        android:fontFamily="@font/inter" />
+</io.github.ezequielpa4.ambienttv.FrostLayout>

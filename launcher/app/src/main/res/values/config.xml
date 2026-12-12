@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Configuración de Ambient TV. Cambiá estos valores y volvé a compilar.
+  Para ver los paquetes instalados en tu TV:  adb shell pm list packages
+-->
+<resources>
+
+    <!-- Apps fijas al principio, en este orden. Las que no estén instaladas se omiten.
+         Después podés reordenar todo desde el control (botón ⇅ o mantener OK). -->
+    <string-array name="dock_apps">
+        <item>com.google.android.youtube.tv</item>
+        <item>com.google.android.youtube.tvmusic</item>
+        <item>com.android.vending</item>
+    </string-array>
+
+    <!-- Apps que nunca se muestran como mosaico (por ejemplo, el salvapantallas del fabricante). -->
+    <string-array name="hidden_apps">
+        <item>com.mitv.dream</item>
+    </string-array>
+
+    <!-- Paquete de la app de TV en vivo, si tu equipo tiene sintonizador. Vacío = sin botón. -->
+    <string name="live_tv_package" translatable="false"></string>
+
+    <!-- Mosaicos por fila. -->
+    <integer name="columns">5</integer>
+
+    <!-- Apps que aparecen en el botón Streaming (activar/pausar). -->
+    <string-array name="streaming_apps">
+        <item>com.netflix.ninja</item>
+        <item>com.amazon.amazonvideo.livingroom</item>
+    </string-array>
+
+    <!-- Ubicación para el clima (Open-Meteo, sin cuenta) y el cálculo de la Luna.
+         Buscá las coordenadas de tu ciudad en https://www.latlong.net o en Google Maps.
+         Latitud negativa = hemisferio sur. -->
+    <string name="weather_city" translatable="false">Córdoba</string>
+    <string name="weather_latitude" translatable="false">-31.4135</string>
+    <string name="weather_longitude" translatable="false">-64.1811</string>
+</resources>
