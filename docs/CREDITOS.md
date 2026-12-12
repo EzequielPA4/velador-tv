@@ -1,6 +1,6 @@
 # Créditos de las imágenes de muestra
 
-Las imágenes de [`docs/colecciones/`](colecciones/) y de la captura del salvapantallas pertenecen a sus autores y se usan bajo la licencia indicada. Son una muestra de una galería armada con [`tools/gallery/galeria.py`](../tools/gallery/galeria.py); el repositorio no incluye la galería.
+Las imágenes de [`docs/colecciones/`](colecciones/) pertenecen a sus autores y se usan bajo la licencia indicada. Son una muestra de una galería armada con [`tools/gallery/galeria.py`](../tools/gallery/galeria.py); el repositorio no incluye la galería.
 
 Cada mosaico se lee de izquierda a derecha y de arriba hacia abajo.
 
@@ -84,7 +84,3 @@ Cada mosaico se lee de izquierda a derecha y de arriba hacia abajo.
 1. [De Molen (windmill) and the nuclear power plant cooling tower in Doel, Belgium (DSCF3859)](https://commons.wikimedia.org/?curid=68549985) — Trougnouf, 2018. Wikimedia Commons · CC BY 4.0.
 1. [Dülmen, Solarpark -- 2014 -- 7060](https://commons.wikimedia.org/?curid=32016458) — Dietmar Rabich, 2014. Wikimedia Commons · CC BY-SA 4.0.
 1. [Ruppur Nuclear Power Plant , Ruppur, Pabna](https://commons.wikimedia.org/?curid=145496717) — Sanvi Ahmed Saim, 2023. Wikimedia Commons · CC BY-SA 4.0.
-
-## Captura del salvapantallas
-
-- [Iglesia San José de Cachi 03](https://commons.wikimedia.org/?curid=82312723) — Bernard Gagnon, 2018. Wikimedia Commons · CC BY-SA 4.0.

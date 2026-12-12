@@ -2,7 +2,7 @@
 
 Listas de paquetes agrupadas y comentadas para desactivar en cada equipo. Son **puntos de partida para ese firmware**, no garantías: revisá cada línea y comentá con `#` lo que uses o no sepas qué es.
 
-Instalá y probá Ambient TV **antes** de aplicar una lista que desactive el launcher de fábrica, y guardá el estado original (ver el [README](../README.md#2-guardar-el-estado-original)).
+Instalá y probá Velador **antes** de aplicar una lista que desactive el launcher de fábrica, y guardá el estado original (ver el [README](../README.md#2-guardar-el-estado-original)).
 
 | Carpeta | Equipo | Sistema | Notas |
 |---|---|---|---|

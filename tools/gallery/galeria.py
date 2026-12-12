@@ -1,4 +1,4 @@
-"""Arma tu propia galería de imágenes para el salvapantallas de Ambient TV y la copia al TV.
+"""Arma tu propia galería de imágenes para el salvapantallas de Velador y la copia al TV.
 
 Las imágenes NO vienen con el proyecto: cada uno elige sus colecciones en colecciones.json.
 Fuentes abiertas, sin claves ni cuentas:
@@ -39,8 +39,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 OUT = ROOT / "galeria"
 RAW, ART, BG = OUT / "raw", OUT / "art", OUT / "bg"
-PACKAGE = "io.github.ezequielpa4.ambienttv"
-UA = {"User-Agent": "AmbientTV-gallery/1.0 (+https://github.com/EzequielPA4/ambient-tv)"}
+PACKAGE = "io.github.ezequielpa4.velador"
+UA = {"User-Agent": "Velador-gallery/1.0 (+https://github.com/EzequielPA4/velador)"}
 W, H = 1920, 1080
 MIN_LONG_SIDE = 1600
 PER_TERM = 9
@@ -273,7 +273,7 @@ def subir(host):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser(description="Galería de imágenes para Ambient TV")
+    ap = argparse.ArgumentParser(description="Galería de imágenes para Velador")
     sp = ap.add_subparsers(dest="cmd", required=True)
     d = sp.add_parser("descargar", help="descarga y prepara las imágenes de colecciones.json")
     d.add_argument("colecciones", nargs="*", help="solo estas colecciones (por defecto, todas)")

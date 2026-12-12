@@ -35,7 +35,7 @@
         </activity>
 
         <!-- Screensaver: pick it in Settings, or `settings put secure screensaver_components
-             io.github.ezequielpa4.ambienttv/.ClockDream` over adb. -->
+             io.github.ezequielpa4.velador/.ClockDream` over adb. -->
         <service
             android:name=".ClockDream"
             android:label="@string/dream_name"

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Ambient TV</string>
+    <string name="app_name">Velador</string>
     <string name="inputs">Inputs</string>
     <string name="wifi">Wi-Fi</string>
     <string name="settings">Settings</string>
@@ -19,8 +19,8 @@
     <string name="not_available">Not available on this TV</string>
     <string name="cant_open">Can\'t open %1$s</string>
     <string name="date_format">EEEE  d MMMM</string>
-    <string name="dream_name">Ambient TV · Reloj</string>
-    <string name="art_dream_name">Ambient TV · Galería</string>
+    <string name="dream_name">Velador · Reloj</string>
+    <string name="art_dream_name">Velador · Galería</string>
     <string name="gallery_empty">Gallery not copied yet</string>
     <string name="streaming">Streaming</string>
     <string name="screensaver_now">Screensaver</string>

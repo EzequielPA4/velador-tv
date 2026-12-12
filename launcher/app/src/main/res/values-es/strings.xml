@@ -18,8 +18,8 @@
     <string name="not_available">No disponible en este dispositivo</string>
     <string name="cant_open">No se puede abrir %1$s</string>
     <string name="date_format">EEEE d \'de\' MMMM</string>
-    <string name="dream_name">Ambient TV · Reloj</string>
-    <string name="art_dream_name">Ambient TV · Galería</string>
+    <string name="dream_name">Velador · Reloj</string>
+    <string name="art_dream_name">Velador · Galería</string>
     <string name="gallery_empty">La galería todavía no se copió</string>
     <string name="streaming">Streaming</string>
     <string name="screensaver_now">Salvapantallas</string>

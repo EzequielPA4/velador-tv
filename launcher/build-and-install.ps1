@@ -35,12 +35,12 @@ if ($LASTEXITCODE -ne 0) { throw 'APK upload failed' }
 $out = & $py -I ..\tools\tv.py 'pm install -r /data/local/tmp/tvhome.apk; rm -f /data/local/tmp/tvhome.apk'
 Write-Host $out
 if ("$out" -notmatch 'Success') { throw 'pm install failed; the stock launcher was left untouched' }
-$out = & $py -I ..\tools\tv.py 'cmd package set-home-activity --user 0 io.github.ezequielpa4.ambienttv'
+$out = & $py -I ..\tools\tv.py 'cmd package set-home-activity --user 0 io.github.ezequielpa4.velador'
 Write-Host $out
 if ("$out" -match 'Error') { throw 'could not set the new launcher as home; the stock launcher was left untouched' }
 @(
-    'pm grant io.github.ezequielpa4.ambienttv android.permission.ACCESS_FINE_LOCATION 2>/dev/null; echo location-granted',
-    'cmd package set-home-activity --user 0 io.github.ezequielpa4.ambienttv',
+    'pm grant io.github.ezequielpa4.velador android.permission.ACCESS_FINE_LOCATION 2>/dev/null; echo location-granted',
+    'cmd package set-home-activity --user 0 io.github.ezequielpa4.velador',
     "pm disable-user --user 0 $StockLauncher"
 ) | & $py -I ..\tools\tv.py --batch
 Write-Host 'Installed. Press Home on the remote to see it.'

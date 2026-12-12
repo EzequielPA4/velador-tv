@@ -1,6 +1,6 @@
 # Xiaomi Mi TV Stick (MiTV-AESP0, codename aquaman), Android TV 9 (SDK 28), 1 GB de RAM, Amlogic/droidlogic.
 # Sin sintonizador ni entradas HDMI propias: dejá live_tv_package vacío en config.xml.
-# Launcher de fábrica: com.google.android.tvlauncher (build-and-install lo desactiva al instalar Ambient TV).
+# Launcher de fábrica: com.google.android.tvlauncher (build-and-install lo desactiva al instalar Velador).
 #
 # Aplicar:   TV_HOST=<ip del tv> tools/disable.sh examples/xiaomi-mi-tv-stick/debloat.txt
 # Deshacer:  TV_HOST=<ip del tv> tools/restore.sh examples/xiaomi-mi-tv-stick/debloat.txt
@@ -17,7 +17,7 @@
 #   Tras reiniciar ya no arranca. Como refuerzo, usar un DNS privado que bloquee publicidad (ver README).
 # - Netflix y Prime Video vienen como apps de sistema y arrancan solas al prender el TV aunque no las uses
 #   (≈ 100 MB de RAM entre las dos). Forzar detención no persiste. Si casi no las usás, desactivarlas
-#   ayuda mucho en 1 GB de RAM; el botón Streaming de Ambient TV las vuelve a activar cuando quieras.
+#   ayuda mucho en 1 GB de RAM; el botón Streaming de Velador las vuelve a activar cuando quieras.
 # - Resultado en este equipo: ZRAM de 216 MB a ~50 MB y ~350 MB de RAM libre con el TV en reposo.
 
 # Telemetría de Xiaomi y Google
@@ -44,7 +44,7 @@ com.google.android.play.games
 com.google.android.katniss                     # búsqueda por voz / Asistente (desactiva el micrófono del control)
 com.google.android.speech.pumpkin
 com.google.android.marvin.talkback             # lector de pantalla (accesibilidad)
-com.google.android.backdrop                    # Modo ambiente de Google (~68 MB); lo reemplaza la Galería de Ambient TV
+com.google.android.backdrop                    # Modo ambiente de Google (~68 MB); lo reemplaza la Galería de Velador
 
 # Opcional, según uso
 # com.netflix.ninja

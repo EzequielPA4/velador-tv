@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Ambient TV</string>
+    <string name="app_name">Velador</string>
     <string name="inputs">Quellen</string>
     <string name="wifi">WLAN</string>
     <string name="settings">Einstellungen</string>
@@ -19,5 +19,5 @@
     <string name="not_available">Auf diesem TV nicht verfügbar</string>
     <string name="cant_open">%1$s lässt sich nicht öffnen</string>
     <string name="date_format">EEEE, d. MMMM</string>
-    <string name="dream_name">Ambient TV Uhr</string>
+    <string name="dream_name">Velador Uhr</string>
 </resources>

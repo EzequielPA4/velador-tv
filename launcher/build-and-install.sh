@@ -17,8 +17,8 @@ APK=app/build/outputs/apk/debug/app-debug.apk
 printf '%s\n' \
   "pm install -r /data/local/tmp/tvhome.apk" \
   "rm -f /data/local/tmp/tvhome.apk" \
-  "pm grant io.github.ezequielpa4.ambienttv android.permission.ACCESS_FINE_LOCATION 2>/dev/null; echo location-granted" \
-  "cmd package set-home-activity --user 0 io.github.ezequielpa4.ambienttv/.MainActivity" \
+  "pm grant io.github.ezequielpa4.velador android.permission.ACCESS_FINE_LOCATION 2>/dev/null; echo location-granted" \
+  "cmd package set-home-activity --user 0 io.github.ezequielpa4.velador/.MainActivity" \
   "pm disable-user --user 0 $STOCK_LAUNCHER" \
   | "$PY" -I ../tools/tv.py --batch
 echo "Installed. Press Home on the remote to see it."

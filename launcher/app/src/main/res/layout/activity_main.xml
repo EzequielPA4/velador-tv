@@ -222,7 +222,7 @@
     </LinearLayout>
 
     <!-- Clima a lo ancho: ahora · detalles · Sol · Luna (vidrio translúcido). -->
-    <io.github.ezequielpa4.ambienttv.FrostLayout
+    <io.github.ezequielpa4.velador.FrostLayout
         android:id="@+id/weatherCard"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -331,7 +331,7 @@
                 android:textSize="11sp"
                 android:fontFamily="@font/inter" />
 
-            <io.github.ezequielpa4.ambienttv.ArcView
+            <io.github.ezequielpa4.velador.ArcView
                 android:id="@+id/wSunArc"
                 android:layout_width="match_parent"
                 android:layout_height="38dp"
@@ -378,7 +378,7 @@
             android:orientation="horizontal"
             android:gravity="center_vertical">
 
-            <io.github.ezequielpa4.ambienttv.MoonView
+            <io.github.ezequielpa4.velador.MoonView
                 android:id="@+id/wMoon"
                 android:layout_width="40dp"
                 android:layout_height="40dp" />
@@ -420,7 +420,7 @@
                     android:fontFamily="@font/inter" />
             </LinearLayout>
         </LinearLayout>
-    </io.github.ezequielpa4.ambienttv.FrostLayout>
+    </io.github.ezequielpa4.velador.FrostLayout>
 
     <!-- Ayuda del modo mover (reordenar apps). -->
     <TextView
@@ -457,7 +457,7 @@
         android:letterSpacing="0.03" />
 
     <!-- The single floating glass highlight that springs between tiles. -->
-    <io.github.ezequielpa4.ambienttv.GlassView
+    <io.github.ezequielpa4.velador.GlassView
         android:id="@+id/glass"
         android:layout_width="10dp"
         android:layout_height="10dp"

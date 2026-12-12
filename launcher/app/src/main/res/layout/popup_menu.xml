@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Menú desplegable de vidrio (Streaming). -->
-<io.github.ezequielpa4.ambienttv.FrostLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<io.github.ezequielpa4.velador.FrostLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/panel"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -39,4 +39,4 @@
         android:textColor="#80FFFFFF"
         android:textSize="11sp"
         android:fontFamily="@font/inter" />
-</io.github.ezequielpa4.ambienttv.FrostLayout>
+</io.github.ezequielpa4.velador.FrostLayout>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Configuración de Ambient TV. Cambiá estos valores y volvé a compilar.
+  Configuración de Velador. Cambiá estos valores y volvé a compilar.
   Para ver los paquetes instalados en tu TV:  adb shell pm list packages
 -->
 <resources>

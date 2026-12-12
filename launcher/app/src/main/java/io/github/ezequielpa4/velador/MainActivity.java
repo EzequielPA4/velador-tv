@@ -1,4 +1,4 @@
-package io.github.ezequielpa4.ambienttv;
+package io.github.ezequielpa4.velador;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;

@@ -1,8 +1,10 @@
 <div align="center">
 
-# Ambient TV
+# Velador
 
 ### Una pantalla de inicio tranquila para Android TV
+
+*velador: la lámpara de mesa de luz que queda prendida, tranquila, sin molestar.*
 
 Tus apps, el clima, el Sol y la Luna, y un salvapantallas de arte y fotografía que vos elegís.<br>
 Sin publicidad, sin recomendaciones, sin rastreo.
@@ -12,7 +14,7 @@ Sin publicidad, sin recomendaciones, sin rastreo.
 [![Java](https://img.shields.io/badge/Java-17-555555?style=flat-square)](launcher/app/build.gradle)
 [![Licencia](https://img.shields.io/badge/Licencia-MIT-blue?style=flat-square)](LICENSE)
 
-![Pantalla de inicio de Ambient TV](docs/inicio.jpg)
+![Pantalla de inicio de Velador](docs/inicio.jpg)
 
 **Hecho y configurado con [Claude](https://claude.ai) en un Xiaomi Mi TV Stick de 1 GB.**<br>
 Vos podés hacer lo mismo con tu TV: [instalalo con Claude](#instalalo-con-claude) o [a mano](#instalación-manual).
@@ -69,7 +71,7 @@ Este proyecto se hizo conversando con Claude: diagnosticar el TV, desactivar lo 
 
 Claude revisa tu equipo, te pregunta qué apps usás, te explica cada cambio antes de hacerlo, compila e instala el launcher, arma tu galería y deja anotado cómo deshacer cada paso.
 
-> Ambient TV no está afiliado a Anthropic ni avalado por ella. Claude es opcional: todo se puede hacer a mano con las instrucciones de abajo.
+> Velador no está afiliado a Anthropic ni avalado por ella. Claude es opcional: todo se puede hacer a mano con las instrucciones de abajo.
 
 ---
 
@@ -158,7 +160,7 @@ Para ver los paquetes instalados: `tools/tv.py 'pm list packages'`.
 
 ### 4. Compilar e instalar
 
-El script compila, instala, elige Ambient TV como inicio y desactiva el launcher de fábrica (solo si la instalación salió bien):
+El script compila, instala, elige Velador como inicio y desactiva el launcher de fábrica (solo si la instalación salió bien):
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File launcher/build-and-install.ps1 -TvHost 192.168.1.50 -StockLauncher com.google.android.tvlauncher
@@ -172,14 +174,14 @@ Usá como `StockLauncher` el paquete que quedó en `backup/inicio-antes.txt` (en
 
 ### 5. Activar el salvapantallas Galería
 
-Elegí **Ambient TV · Galería** en Ajustes → Salvapantallas, o:
+Elegí **Velador · Galería** en Ajustes → Salvapantallas, o:
 
 ```powershell
-./tools/venv/Scripts/python.exe -I tools/tv.py 'settings put secure screensaver_components io.github.ezequielpa4.ambienttv/.ArtDream'
+./tools/venv/Scripts/python.exe -I tools/tv.py 'settings put secure screensaver_components io.github.ezequielpa4.velador/.ArtDream'
 ./tools/venv/Scripts/python.exe -I tools/tv.py 'settings put secure screensaver_enabled 1'
 ```
 
-Sin imágenes, la Galería muestra un aviso con la hora y el clima. También está **Ambient TV · Reloj**, un salvapantallas que muestra solo la hora.
+Sin imágenes, la Galería muestra un aviso con la hora y el clima. También está **Velador · Reloj**, un salvapantallas que muestra solo la hora.
 
 ---
 
@@ -210,7 +212,7 @@ Todo se adapta a 1920×1080 sin recortes feos: lo que no es 16:9 se muestra comp
 
 **Licencias:** se aceptan solo imágenes de dominio público, CC0, CC BY y CC BY-SA (nunca "no comercial" ni "sin derivadas"). El salvapantallas muestra autor y licencia de cada una, como piden esas licencias. Las imágenes son de sus autores, no de este proyecto.
 
-¿Querés las mismas colecciones en el orden de rotación? El orden está en `Gallery.ORDER` ([Gallery.java](launcher/app/src/main/java/io/github/ezequielpa4/ambienttv/Gallery.java)); las colecciones nuevas se agregan al final.
+¿Querés las mismas colecciones en el orden de rotación? El orden está en `Gallery.ORDER` ([Gallery.java](launcher/app/src/main/java/io/github/ezequielpa4/velador/Gallery.java)); las colecciones nuevas se agregan al final.
 
 ---
 
@@ -259,7 +261,7 @@ Todo se **desactiva** con `pm disable-user` y se revierte con `pm enable`; no se
 
 ## Privacidad
 
-- La única conexión a Internet de Ambient TV es la consulta del clima a `api.open-meteo.com` (cada 30 minutos como mucho), con las coordenadas que vos pusiste en `config.xml`.
+- La única conexión a Internet de Velador es la consulta del clima a `api.open-meteo.com` (cada 30 minutos como mucho), con las coordenadas que vos pusiste en `config.xml`.
 - No usa cuentas, no tiene publicidad ni analíticas, no envía nada sobre lo que mirás.
 - La Luna se calcula en el TV. La galería se lee de la memoria del TV.
 - El permiso de ubicación solo sirve para mostrar el nombre de la red Wi-Fi (Android lo exige para eso).
@@ -267,7 +269,7 @@ Todo se **desactiva** con `pm disable-user` y se revierte con `pm enable`; no se
 ## Cómo está hecho
 
 ```text
-launcher/app/src/main/java/io/github/ezequielpa4/ambienttv/
+launcher/app/src/main/java/io/github/ezequielpa4/velador/
   MainActivity.java   inicio, navegación con el control, clima, botones, modo mover
   AppAdapter.java     apps, orden guardado, colores distintos por app
   Weather.java        Open-Meteo (caché de 30 min)
@@ -286,7 +288,7 @@ Java 17, `minSdk 26`, `compileSdk 34`, `targetSdk 29`. Sin dependencias de red n
 ## Créditos y licencia
 
 - Basado en **[Claude TV](https://github.com/MinTALI/claude-tv)** (Vishal), a su vez derivado de **[tv-vibehack](https://github.com/Gathin23/tv-vibehack)** de Gathin: el launcher base, la navegación, el cliente ADB y las listas de limpieza de otros modelos. Gracias.
-- Ambient TV agrega el clima completo, el Sol y la Luna, el salvapantallas Galería, la herramienta de galería, el reordenamiento desde el control, el menú Streaming, el diseño nuevo y la configuración para el Xiaomi Mi TV Stick.
+- Velador agrega el clima completo, el Sol y la Luna, el salvapantallas Galería, la herramienta de galería, el reordenamiento desde el control, el menú Streaming, el diseño nuevo y la configuración para el Xiaomi Mi TV Stick.
 - Código bajo licencia **MIT** (ver [LICENSE](LICENSE)). Tipografías **Inter** y **Outfit** bajo SIL Open Font License 1.1 ([Inter](launcher/INTER-FONT-LICENSE-OFL.txt), [Outfit](launcher/FONT-LICENSE-OFL.txt)).
 - Datos del clima: [Open-Meteo](https://open-meteo.com) (CC BY 4.0).
 - Las imágenes de las capturas y de las colecciones de ejemplo pertenecen a sus autores; ver [docs/CREDITOS.md](docs/CREDITOS.md).

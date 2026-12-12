@@ -1,4 +1,4 @@
-package io.github.ezequielpa4.ambienttv;
+package io.github.ezequielpa4.velador;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -170,7 +170,7 @@ final class Weather {
             c = (HttpURLConnection) new URL(urlStr).openConnection();
             c.setConnectTimeout(8000);
             c.setReadTimeout(8000);
-            c.setRequestProperty("User-Agent", "AmbientTV-launcher");
+            c.setRequestProperty("User-Agent", "Velador-launcher");
             if (c.getResponseCode() != 200) return null;
             try (InputStream in = c.getInputStream()) {
                 ByteArrayOutputStream out = new ByteArrayOutputStream();
